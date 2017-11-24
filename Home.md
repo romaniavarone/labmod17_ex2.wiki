@@ -1,6 +1,6 @@
 
 ### EX2 - MODELLAZIONE Di UN ELEMENTO D'ARREDO IKEA (SEDIA STEFAN)
-(realizzato in )
+(nb: realizzato in Blender)
 
 ## Passo 1) Creare file immagine di riferimento
 ![](https://raw.githubusercontent.com/romaniavarone/labmod17_ex2/master/img/ref/Schermata%202017-11-21%20alle%2001.10.39.png)
