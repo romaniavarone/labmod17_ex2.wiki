@@ -32,4 +32,4 @@
 
 ## Passo 6) rendering
 ![](https://raw.githubusercontent.com/romaniavarone/labmod17_ex2/master/render/872934_TOTALE.png)
-![](https://github.com/romaniavarone/labmod17_ex2/blob/master/img/tutorial/render%20stefan.png?raw=true)
+![](https://github.com/romaniavarone/labmod17_ex2/blob/master/img/tutorial/render%20stefan.png?raw=false)
